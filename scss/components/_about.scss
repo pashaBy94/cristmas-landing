@@ -1,0 +1,74 @@
+@import "./../abstracts/variables";
+.about {
+  background: url("./../images/bg-snow.png") center/cover no-repeat;
+  padding: 59px 0;
+  &__wrapper {
+    background-color: $white-color;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas: "a b";
+  }
+  &__description {
+    grid-area: a;
+    padding: 0 152px 0 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+  }
+  &__subtitle {
+    @extend .font-caption;
+    color: $primary-color;
+  }
+  &__title {
+    @extend .font-header2;
+  }
+  &__text {
+    @extend .font-paragraph;
+  }
+  &__imag {
+    display: block;
+    border-radius: inherit;
+    grid-area: b;
+    height: 528px;
+    width: 100%;
+    object-fit: cover;
+  }
+}
+@media (max-width: 1200px) {
+  .about {
+    &__description {
+      padding: 0 122px 0 50px;
+    }
+  }
+}
+@media (max-width: 1024px) {
+  .about {
+    &__description {
+      padding: 0 102px 0 44px;
+    }
+  }
+}
+@media (max-width: 768px) {
+  .about {
+    padding: 60px 0;
+
+    &__description {
+      padding: 0 60px 0 60px;
+    }
+  }
+}
+@media (max-width: 640px) {
+  .about {
+    &__wrapper {
+      display: block;
+    }
+    &__description {
+      padding: 60px 20px 60px 20px;
+    }
+    &__text {
+      line-height: 1.5;
+    }
+  }
+}

@@ -1,0 +1,75 @@
+@import "./../abstracts/variables";
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+html {
+  scroll-behavior: smooth;
+}
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+ul,
+li,
+p,
+figure,
+span {
+  margin: 0;
+  padding: 0;
+}
+ul,
+li {
+  list-style-type: none;
+}
+button {
+  background-color: transparent;
+  color: inherit;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+a {
+  text-decoration: none;
+  color: $dark-color;
+  outline: none;
+}
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.content {
+  padding: 0 $padding-1440;
+}
+
+.for-work {
+  color: $tag-purple-color;
+}
+.for-harmony {
+  color: $tag-pink-color;
+}
+.for-health {
+  color: $tag-green-color;
+}
+
+@media (max-width: 1200px) {
+  .content {
+    padding: 0 $padding-1200;
+  }
+}
+@media (max-width: 1024px) {
+  .content {
+    padding: 0 $padding-1024;
+  }
+}
+@media (max-width: 768px) {
+  .content {
+    padding: 0 $padding-768;
+  }
+}

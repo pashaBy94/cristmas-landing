@@ -1,0 +1,16 @@
+@import "./base/typography";
+@import "./base/normolize";
+@import "./base/base";
+
+@import "./layout/header";
+@import "./layout/main";
+@import "./layout/footer";
+
+@import "./components/undepends";
+@import "./components/hero";
+@import "./components/about";
+@import "./components/slider";
+@import "./components/bestgifts";
+@import "./components/cta";
+@import "./components/gifts";
+//1440px 1200px 1024px 768px 640px 380px

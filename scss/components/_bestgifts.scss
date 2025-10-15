@@ -1,0 +1,28 @@
+@import "./../abstracts/variables";
+.best-gifts {
+  color: $white-color;
+  padding: 59px 0 60px 0;
+  text-align: center;
+  background: url("./../images/bg-snow.png") center/cover no-repeat;
+
+  &__caption {
+    @extend .font-caption;
+    margin-bottom: 13px;
+  }
+  &__title {
+    padding-left: 2px;
+    @extend .font-header2;
+    margin-bottom: 19px;
+  }
+}
+@media (max-width: 1024px) {
+}
+@media (max-width: 768px) {
+}
+@media (max-width: 380px) {
+  .best-gifts {
+    &__caption {
+      margin-bottom: 14px;
+    }
+  }
+}

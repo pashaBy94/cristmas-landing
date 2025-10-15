@@ -1,0 +1,30 @@
+@import "./../abstracts/variables";
+
+.hero {
+  padding: 120px 0 122px 0;
+  color: $white-color;
+  background: url("./../images/bg-snow.png") center/cover no-repeat,
+    url("./../images/bg-ball.png") center/cover no-repeat;
+  &__wrapper {
+    margin: 0 auto;
+    display: flex;
+    max-width: 430px;
+    width: 100%;
+    flex-direction: column;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+  }
+  &__caption {
+    @extend .font-caption;
+  }
+  &__title {
+    @extend .font-header1;
+    text-align: center;
+  }
+}
+@media (max-width: 768px) {
+  .hero {
+    padding: 120px 0 120px 0;
+  }
+}

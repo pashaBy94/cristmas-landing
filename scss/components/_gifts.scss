@@ -1,0 +1,40 @@
+@import "./../abstracts/variables";
+.gifts {
+  color: $white-color;
+  padding: 60px 0;
+  background: url("./../images/bg-garland.png") no-repeat;
+  background-position: top center;
+  background-size: 100% auto;
+  text-align: center;
+  &__title {
+    @extend .font-header1;
+    max-width: 430px;
+    margin: 0 auto 20px;
+  }
+  &__filter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 21px;
+  }
+}
+@media (max-width: 768px) {
+  .gifts {
+    padding: 60px 0 59px;
+    margin-bottom: 1px;
+  }
+}
+@media (max-width: 640px) {
+  .gifts {
+    &__filter {
+      gap: 0;
+    }
+  }
+}
+@media (max-width: 380px) {
+  .gifts {
+    padding: 60px 0 59px;
+    margin-bottom: 0;
+  }
+}

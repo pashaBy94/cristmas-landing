@@ -1,0 +1,118 @@
+@import "./../abstracts/variables";
+
+.header {
+  @extend .font-small;
+  &__wrapper {
+    padding: 12px 0 12px 0;
+    display: flex;
+    justify-content: space-between;
+  }
+  &__logo {
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    gap: 8px;
+    border-radius: 12px;
+    &:focus-visible {
+      outline: 2px solid $primary10-color;
+    }
+  }
+  &__nav {
+    &-list {
+      display: flex;
+      gap: 8px;
+    }
+  }
+  &__checkbox {
+    display: none;
+  }
+}
+.button-close,
+.button-open {
+  display: none;
+  font-size: 0;
+}
+@media (max-width: 768px) {
+  .button-open {
+    display: block;
+  }
+  .header {
+    background-color: $white-color;
+    &__button {
+      cursor: pointer;
+      stroke: $dark-color;
+      border-radius: 12px;
+      transition: all 0.6s;
+      @media (hover: hover) {
+        &:hover {
+          stroke: $primary-color;
+          background-color: $primary10-color;
+        }
+      }
+      &-img {
+        width: 40px;
+        height: 40px;
+      }
+    }
+    &__burger {
+      display: block;
+      width: 40px;
+      height: 40px;
+      position: relative;
+      &::after {
+        content: "";
+        display: block;
+        width: 20px;
+        height: 1.5px;
+        position: absolute;
+        top: 15px;
+        left: 10px;
+        background-color: $dark-color;
+        border-radius: 50px;
+        transition: 0.7s;
+      }
+      &::before {
+        content: "";
+        width: 20px;
+        height: 1.5px;
+        display: inline-block;
+        position: absolute;
+        top: 23px;
+        left: 10px;
+        background-color: $dark-color;
+        border-radius: 50px;
+        transition: 0.7s;
+      }
+    }
+    &__nav {
+      display: flex;
+      position: fixed;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      height: calc(100vh - 64px);
+      top: 64px;
+      left: 100%;
+      background-color: $white-color;
+      transition: all 0.2s;
+      &-list {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+      }
+    }
+    &__checkbox {
+      display: none;
+      &:checked ~ .header__nav {
+        left: 0;
+      }
+      &:checked ~ .header__button > .header__burger:after {
+        transform: matrix(0.9, 0.9, -0.4, 1, 0, 4);
+      }
+      &:checked ~ .header__button > .header__burger:before {
+        transform: matrix(0.9, -0.9, 0.4, 1, 0, -4);
+      }
+    }
+  }
+}

@@ -1,0 +1,92 @@
+@font-face {
+  font-family: "Montserrat-semi";
+  font-weight: 600;
+  src: local("Montserrat"),
+    url("./../fonts/Montserrat-SemiBold.woff2") format("woff2"),
+    url("./../fonts/Montserrat-SemiBold.woff") format("woff"),
+    url("./../fonts/Montserrat-SemiBold.ttf") format("ttf");
+}
+
+@font-face {
+  font-family: "Montserrat";
+  font-weight: 400;
+  src: local("Montserrat"),
+    url("./../fonts/Montserrat-Regular.woff2") format("woff2"),
+    url("./../fonts/Montserrat-Regular.woff") format("woff"),
+    url("./../fonts/Montserrat-Regular.ttf") format("ttf");
+}
+
+@font-face {
+  font-family: "Allura";
+  font-weight: 400;
+  src: local("Allura"), url("./../fonts/Allura-Regular.woff2") format("woff2"),
+    url("./../fonts/Allura-Regular.woff") format("woff"),
+    url("./../fonts/Allura-Regular.ttf") format("ttf");
+}
+
+.font-header1 {
+  font-family: "Montserrat-semi";
+  font-size: 32px;
+  line-height: 1.5;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.font-header2 {
+  font-family: "Montserrat-semi";
+  font-size: 24px;
+  line-height: 1.52;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  @media (max-width: 380px) {
+    line-height: 1.5;
+  }
+}
+.font-header3 {
+  font-family: "Montserrat-semi";
+  font-size: 16px;
+  line-height: 1.52;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.font-header4 {
+  font-family: "Montserrat-semi";
+  font-size: 12px;
+  line-height: 1.3;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.font-paragraph {
+  font-family: "Montserrat";
+  font-size: 16px;
+  line-height: 1.48;
+}
+
+.font-large {
+  font-family: "Montserrat-semi";
+  font-size: 24px;
+  line-height: 1.56;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.font-small {
+  font-family: "Montserrat-semi";
+  font-size: 12px;
+  line-height: 1.3;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.font-caption {
+  font-family: "Allura";
+  font-size: 24px;
+  line-height: 1;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+}
+
+.font-slider {
+  font-family: "Montserrat-semi";
+  font-size: 80px;
+  text-transform: uppercase;
+}

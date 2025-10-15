@@ -1,0 +1,45 @@
+.cta {
+  padding: 180px 0;
+  color: $white-color;
+  background: url("./../images/bg-snow.png") center/cover no-repeat,
+    url("./../images/bg-forest.png") center/cover no-repeat;
+  &__wrapper {
+    margin: 0 auto;
+    max-width: 430px;
+    width: 100%;
+    text-align: center;
+  }
+  &__caption {
+    @extend .font-caption;
+    margin-bottom: 1px;
+  }
+  &__time {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+  }
+  &__title {
+    @extend .font-header2;
+    text-align: center;
+    margin-bottom: 18px;
+  }
+  &__button {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .cta {
+    padding: 180px 0 179px 0;
+  }
+}
+@media (max-width: 380px) {
+  .cta {
+    padding: 181px 0 179px 0;
+    &__title {
+      margin-bottom: 19px;
+    }
+  }
+}

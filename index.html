@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="This is christmas shop." />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="./images/logo.svg" />
+    <link rel="stylesheet" href="./css/index.css" />
+    <title>Christmas shop 3</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <header class="header" aria-label="header">
+        <div class="content">
+          <div class="header__wrapper">
+            <a href="./" class="logo" aria-label="logo link to home page">
+              <img src="./images/logo.svg" alt="Logo" />
+              <span>the gifts</span>
+            </a>
+            <div class="header__menu">
+              <input type="checkbox" id="toggler" class="header__checkbox" />
+              <label for="toggler" class="header__button button-open">
+                <span class="header__burger"></span>
+              </label>
+              <nav class="header__nav" aria-label="navigation menu">
+                <ul class="header__nav-list" aria-label="navigation menu list">
+                  <li class="header__nav-item">
+                    <a
+                      href="./page/gifts"
+                      class="button button-link"
+                      aria-label="link to gifts"
+                      >gifts</a
+                    >
+                  </li>
+                  <li class="header__nav-item">
+                    <a
+                      href="#about"
+                      class="button button-link"
+                      aria-label="link to about"
+                      >about</a
+                    >
+                  </li>
+                  <li class="header__nav-item">
+                    <a
+                      href="#best"
+                      class="button button-link"
+                      aria-label="link to best"
+                      >best</a
+                    >
+                  </li>
+                  <li class="header__nav-item">
+                    <a
+                      href="#contacts"
+                      class="button button-link"
+                      aria-label="link to contacts"
+                      >contacts</a
+                    >
+                  </li>
+                </ul>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </header>
+      <main class="main" aria-label="content main">
+        <section class="hero" aria-label="section hero">
+          <div class="hero__wrapper">
+            <p class="hero__caption">Merry Christmas</p>
+            <h1 class="hero__title" aria-label="hero title">
+              Gift yourself the magic of new possibilities
+            </h1>
+            <a
+              href="./page/gifts"
+              class="magic-button"
+              aria-label="hero button"
+            >
+              Explore Magical Gifts
+            </a>
+            <p class="hero__caption">and Happy New Year</p>
+          </div>
+        </section>
+        <section class="about" aria-label="section about" id="about">
+          <div class="content">
+            <div class="about__wrapper">
+              <div class="about__description">
+                <h2 class="about__subtitle" aria-label="subtitle about">
+                  About
+                </h2>
+                <h3 class="about__title" aria-label="title about">
+                  Unleash your inner superhero!
+                </h3>
+                <p class="about__text">
+                  This New Year marks the beginning of your journey to inner
+                  harmony and new strengths. We offer unique gifts that will
+                  help you improve your life.
+                </p>
+              </div>
+              <img
+                src="./images/santa.png"
+                alt="Magic hero"
+                class="about__imag"
+              />
+            </div>
+          </div>
+        </section>
+        <section class="slider" aria-label="section slider">
+          <div class="content">
+            <p class="slider__caption">Become Happier!</p>
+            <h2 class="slider__title" aria-label="slider title">
+              in the new 2025
+            </h2>
+          </div>
+          <div class="slider__content">
+            <div class="carousel">
+              <ul class="slider__carousel" aria-label="slider carousel">
+                <li class="slider__item">
+                  <h3 class="slider__item-title" aria-label="slider item title">
+                    live
+                  </h3>
+                  <img
+                    src="./images/snowman.png"
+                    alt="snowman"
+                    class="slider__image"
+                  />
+                </li>
+                <li class="slider__item">
+                  <h3 class="slider__item-title" aria-label="slider item title">
+                    create
+                  </h3>
+                  <img
+                    src="./images/christmas-trees.png"
+                    alt="christmas trees"
+                    class="slider__image"
+                  />
+                </li>
+                <li class="slider__item">
+                  <h3 class="slider__item-title" aria-label="slider item title">
+                    love
+                  </h3>
+                  <img
+                    src="./images/christmas-tree-ball.png"
+                    alt="christmas tree ball"
+                    class="slider__image"
+                  />
+                </li>
+                <li class="slider__item">
+                  <h3 class="slider__item-title" aria-label="slider item title">
+                    dream
+                  </h3>
+                  <img
+                    src="./images/fairytale-house.png"
+                    alt="christmas tree ball"
+                    class="slider__image"
+                  />
+                </li>
+              </ul>
+            </div>
+            <div class="content">
+              <div class="slider__control">
+                <button
+                  class="slider__control-button slider__left"
+                  aria-label="slider button left"
+                  disabled
+                >
+                  <svg class="slider__control-image">
+                    <use href="./images/sprites.svg#left" />
+                  </svg>
+                </button>
+                <button
+                  class="slider__control-button slider__right"
+                  aria-label="slider button right"
+                >
+                  <svg class="slider__control-image">
+                    <use href="./images/sprites.svg#right" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="best-gifts" aria-label="section best gifts" id="best">
+          <div class="content">
+            <p class="best-gifts__caption">Best Gifts</p>
+            <h2 class="best-gifts__title" aria-label="best gifts title">
+              especially for you
+            </h2>
+            <ul class="gifts-list" aria-label="best gifts list"></ul>
+          </div>
+        </section>
+        <section class="cta" aria-label="section cta">
+          <div class="cta__wrapper">
+            <h2 class="cta__title" aria-label="cta title">
+              Ready to start your journey to a better version of yourself?
+            </h2>
+            <a
+              href="./page/gifts"
+              class="magic-button cta__button"
+              aria-label="cta button"
+            >
+              Explore Magical Gifts
+            </a>
+            <div class="cta__time">
+              <p class="cta__caption">T he New Year is Coming Soon...</p>
+              <ul class="date" aria-label="date">
+                <li class="date__item">
+                  <span class="date__number date__day">47</span>
+                  <span class="date__capture">days</span>
+                </li>
+                <li class="date__item">
+                  <span class="date__number date__hour">5</span>
+                  <span class="date__capture">hours</span>
+                </li>
+                <li class="date__item">
+                  <span class="date__number date__minute">34</span>
+                  <span class="date__capture">minutes</span>
+                </li>
+                <li class="date__item">
+                  <span class="date__number date__second">12</span>
+                  <span class="date__capture">seconds</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="footer" aria-label="footer" id="contacts">
+        <div class="content">
+          <div class="footer__contacts">
+            <a
+              href="tel:+375291112233"
+              class="footer__contact"
+              aria-label="link to call"
+            >
+              <img
+                src="./images/santa-claus.png"
+                alt="santa"
+                class="footer__contact-image"
+              />
+              <h3 class="footer__contact-title" aria-label="subtitle number">
+                +375 (29) 111-22-33
+              </h3>
+              <span class="footer__contact-text">Call Us</span>
+            </a>
+            <a
+              href="https://www.google.com/maps/place/%D1%81%D0%B0%D0%BB%D0%BE%D0%BD+%D0%9C%D0%90%D0%AF%D0%9A/@53.871716,30.350077,17z/data=!4m6!3m5!1s0x46d0522ff01345c7:0x88b0777a04d6716f!8m2!3d53.8704974!4d30.3497797!16s%2Fg%2F11f_q438y1?entry=ttu&g_ep=EgoyMDI0MTEwNi4wIKXMDSoASAFQAw%3D%3D"
+              target="_blank"
+              class="footer__contact"
+              aria-label="link to meet"
+            >
+              <img
+                src="./images/christmas-tree.png"
+                alt="tree"
+                class="footer__contact-image"
+              />
+              <h3 class="footer__contact-title" aria-label="subtitle magic">
+                Magic forest
+              </h3>
+              <span class="footer__contact-text">meet us</span>
+            </a>
+            <a
+              href="mailto:gifts@magic.com"
+              class="footer__contact"
+              aria-label="link to send mail"
+            >
+              <img
+                src="./images/snake.png"
+                alt="snake"
+                class="footer__contact-image"
+              />
+              <h3 class="footer__contact-title" aria-label="mail">
+                gifts@magic.com
+              </h3>
+              <span class="footer__contact-text">write us</span>
+            </a>
+          </div>
+          <div class="footer__footnote">
+            <ul class="footer__messanger" aria-label="list messanger">
+              <li class="footer__messanger-item">
+                <a
+                  href="#"
+                  class="footer__messanger-link"
+                  aria-label="link messanger"
+                >
+                  <svg class="footer__messanger-image">
+                    <use href="./images/sprites.svg#telegram" />
+                  </svg>
+                </a>
+              </li>
+              <li class="footer__messanger-item">
+                <a
+                  href="#"
+                  class="footer__messanger-link"
+                  aria-label="link messanger"
+                >
+                  <svg class="footer__messanger-image">
+                    <use href="./images/sprites.svg#facebook" />
+                  </svg>
+                </a>
+              </li>
+              <li class="footer__messanger-item">
+                <a
+                  href="#"
+                  class="footer__messanger-link"
+                  aria-label="link messanger"
+                >
+                  <svg class="footer__messanger-image">
+                    <use href="./images/sprites.svg#instagram" />
+                  </svg>
+                </a>
+              </li>
+              <li class="footer__messanger-item">
+                <a
+                  href="#"
+                  class="footer__messanger-link"
+                  aria-label="link messanger"
+                >
+                  <svg class="slider__control-image">
+                    <use href="./images/sprites.svg#x" />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+            <p class="footer__signature">
+              © Copyright 2025, All Rights Reserved
+            </p>
+            <a
+              href="https://rs.school/"
+              target="_blank"
+              class="footer__link"
+              aria-label="link to school"
+              >Made in Rolling Scopes School</a
+            >
+          </div>
+        </div>
+      </footer>
+      <button class="button-scroller hidden">
+        <svg class="button-scroller__image">
+          <use href="./images/sprites.svg#left" />
+        </svg>
+      </button>
+    </div>
+    <script type="module" src="./scripts/gifts.js"></script>
+    <script type="module" src="./scripts/modal.js"></script>
+    <script src="./scripts/header.js"></script>
+    <script src="./scripts/slider.js"></script>
+    <script async src="./scripts/timer.js"></script>
+    <script src="./scripts/scrolling.js"></script>
+  </body>
+</html>
